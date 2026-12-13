@@ -1,16 +1,16 @@
-<!-- Animated Cyberpunk Neon Wave Header -->
+<!-- Animated Electric Blue Neon Wave Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,48:fe428e,100:a9fef7&height=210&section=header&text=Ashraf%20Yusoff&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Design%20Engineer%20%E2%9A%A1%20AI%20Explorer%20%E2%9A%A1%20Data%20Enthusiast&descSize=17&descAlignY=62&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,50:0077ff,100:00f0ff&height=210&section=header&text=Ashraf%20Yusoff&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Design%20Engineer%20%E2%9A%A1%20AI%20Explorer%20%E2%9A%A1%20Data%20Enthusiast&descSize=17&descAlignY=62&animation=fadeIn"
     alt="Ashraf Yusoff — Design Engineer, AI Explorer, Data Enthusiast"
     width="100%"
   />
 </p>
 
-<!-- Live Neon Typing Tagline -->
+<!-- Live Neon Cyan Typing Tagline -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=A9FEF7&center=true&vCenter=true&width=680&lines=%E2%9A%A1+Design+Engineer+%C2%B7+Turning+complex+ideas+into+reality;%F0%9F%A4%96+AI+Explorer+%C2%B7+Building+with+ML+%26+intelligent+systems;%F0%9F%93%8A+Data+Enthusiast+%C2%B7+Driving+smarter+workflows+with+data;%F0%9F%9A%80+Making+things+for+efficiency"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&width=680&lines=%E2%9A%A1+Design+Engineer+%C2%B7+Turning+complex+ideas+into+reality;%F0%9F%A4%96+AI+Explorer+%C2%B7+Building+with+ML+%26+intelligent+systems;%F0%9F%93%8A+Data+Enthusiast+%C2%B7+Driving+smarter+workflows+with+data;%F0%9F%9A%80+Making+things+for+efficiency"
     alt="Animated tagline"
   />
 </p>
@@ -18,41 +18,33 @@
 <!-- Status & Profile Views Strip -->
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=ashrafyusoff&color=fe428e&style=for-the-badge&label=PROFILE+VIEWS"
+    src="https://komarev.com/ghpvc/?username=ashrafyusoff&color=0088ff&style=for-the-badge&label=PROFILE+VIEWS"
     alt="Profile Views"
   />
   <img
-    src="https://img.shields.io/badge/Kuala_Lumpur-141321?style=for-the-badge&logo=googlemaps&logoColor=A9FEF7"
+    src="https://img.shields.io/badge/Kuala_Lumpur-0B1221?style=for-the-badge&logo=googlemaps&logoColor=00F0FF"
     alt="Kuala Lumpur"
   />
   <img
-    src="https://img.shields.io/badge/Focus-AI_%C2%B7_Data_%C2%B7_Design-141321?style=for-the-badge&labelColor=FE428E&color=141321"
+    src="https://img.shields.io/badge/Focus-AI_%C2%B7_Data_%C2%B7_Design-0B1221?style=for-the-badge&labelColor=0088FF&color=0B1221"
     alt="Focus: AI, Data, Design"
   />
 </p>
 
 ---
 
-<h2 align="center">⚡ Live Telemetry Dashboard</h2>
+<h2 align="center">⚡ Activity &amp; Languages</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ashrafyusoff&show_icons=true&theme=radical&hide_border=true&bg_color=141321&title_color=fe428e&icon_color=f8d847&text_color=a9fef7"
+    src="https://streak-stats.demolab.com/?user=ashrafyusoff&hide_border=true&background=0B1221&ring=00F0FF&fire=0088FF&currStreakLabel=00F0FF&currStreakNum=FFFFFF&sideNums=E0F2FE&sideLabels=7DD3FC&dates=94A3B8&stroke=1E293B"
     height="168"
-    alt="Ashraf's GitHub Stats"
+    alt="Ashraf's GitHub Streak Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashrafyusoff&layout=compact&theme=radical&hide_border=true&bg_color=141321&title_color=fe428e&text_color=a9fef7"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashrafyusoff&layout=compact&hide_border=true&bg_color=0B1221&title_color=00F0FF&text_color=E0F2FE"
     height="168"
     alt="Ashraf's Top Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=ashrafyusoff&theme=radical&hide_border=true&background=141321&ring=fe428e&fire=f8d847&currStreakLabel=a9fef7"
-    height="172"
-    alt="Ashraf's GitHub Streak Stats"
   />
 </p>
 
@@ -69,11 +61,11 @@
 
 <p align="center">
   <img
-    src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=A9FEF7"
+    src="https://img.shields.io/badge/NumPy-0B1221?style=for-the-badge&logo=numpy&logoColor=00F0FF"
     alt="NumPy"
   />
   <img
-    src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"
+    src="https://img.shields.io/badge/Keras-0B1221?style=for-the-badge&logo=keras&logoColor=38BDF8"
     alt="Keras"
   />
 </p>
@@ -107,7 +99,7 @@
 <p align="center">
   <a href="https://ashrafyusoff.github.io/resume-portfolio/" target="_blank">
     <img
-      src="https://img.shields.io/badge/Portfolio-FE428E?style=for-the-badge&logo=githubpages&logoColor=141321"
+      src="https://img.shields.io/badge/Portfolio-0088FF?style=for-the-badge&logo=githubpages&logoColor=white"
       alt="Portfolio"
     />
   </a>
@@ -119,17 +111,17 @@
   </a>
   <a href="mailto:wanashraf2127@gmail.com">
     <img
-      src="https://img.shields.io/badge/Email-141321?style=for-the-badge&logo=gmail&logoColor=F8D847"
+      src="https://img.shields.io/badge/Email-0B1221?style=for-the-badge&logo=gmail&logoColor=00F0FF"
       alt="Email"
     />
   </a>
 </p>
 
-<!-- Matching Animated Neon Wave Footer -->
+<!-- Matching Animated Electric Blue Neon Wave Footer -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:a9fef7,52:fe428e,100:141321&height=110&section=footer"
-    alt="Neon footer wave"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:0077ff,100:0a0f1e&height=110&section=footer"
+    alt="Electric blue neon footer wave"
     width="100%"
   />
 </p>

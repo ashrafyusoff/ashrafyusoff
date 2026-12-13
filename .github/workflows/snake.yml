@@ -18,13 +18,13 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate Cyberpunk Neon contribution snake SVGs
+      - name: Generate Electric Blue Neon contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=fe428e&color_dots=#ebedf0,#ffc2dc,#ff85b8,#fe428e,#b80054
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=fe428e&color_dots=#1c1b29,#3b1d45,#7a205c,#c22976,#fe428e
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=0077ff&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#0369a1
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=00f0ff&color_dots=#0f172a,#0c356a,#0059b3,#0096ff,#00f0ff
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
